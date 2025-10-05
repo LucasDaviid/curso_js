@@ -1,1 +1,1 @@
-console.log("Hello, World!\n'Olá, Mundo!'");
+console.log('Meu nome é "Lucas". Estou aprendendo JavaScript às', 5, 'da tarde.');
